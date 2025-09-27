@@ -1,8 +1,8 @@
-# 🧠 Python & SQL Assignment (Django Project)
+#  Python & SQL Assignment (Django Project)
 
 This repository contains a Django-based solution to a Python and SQL assignment focused on ETL (Extract, Transform, Load) operations and data validation for sales data.
 
-## 📄 Contents
+## Contents
 
 - `Python Assignment -Python, SQL.pdf` — Original assignment brief
 - `etl_sales_results.csv` — Transformed sales data output
@@ -11,7 +11,7 @@ This repository contains a Django-based solution to a Python and SQL assignment 
 - `sales_etl_project/` — Django project folder
 - `README.md` — Project documentation
 
-## ⚙️ ETL Overview
+## ETL Overview
 
 The ETL process includes:
 - **Extraction** of raw sales data
@@ -28,7 +28,7 @@ The ETL process includes:
 | 171-0002370-0601169  | 57571868836379  | A      | 1                | 499.0     | 0.0                | 499.0       | 499.0    |
 | 171-0004526-2028348  | 33851287891403  | A      | 1                | 1699.0    | 0.0                | 1699.0      | 1699.0   |
 
-## ✅ Validation Summary
+## Validation Summary
 
 - **Total Records**: 41,052  
 - **Sales by Region**:  
@@ -36,7 +36,7 @@ The ETL process includes:
 - **Average Net Sale**: ₹842.13  
 - **Duplicate Order IDs**: None found
 
-## 🛠️ Django Setup Instructions
+## Django Setup Instructions
 
 
 2. Create Project & App
